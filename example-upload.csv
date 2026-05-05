@@ -1,0 +1,13 @@
+item_name,synonyms,category,aisle_number,hint,related_items
+pasta,spaghetti|penne|fusilli|rigatoni,Pasta & Rice,4,Middle of aisle eye level,tomato sauce|olive oil|parmesan
+rice,basmati|jasmine rice|long grain,Pasta & Rice,4,Bottom shelf large bags too,sauces|chicken
+olive oil,extra virgin olive oil|EVOO|vegetable oil,Sauces & Condiments,5,Middle of aisle near vinegars,pasta|garlic|tomato sauce
+tomato sauce,pasta sauce|bolognese sauce|marinara|passata,Sauces & Condiments,5,Top shelves large selection,pasta|parmesan|olive oil
+milk,semi skimmed milk|oat milk|almond milk,Dairy & Eggs,6,Back of store chilled section,cereal|butter
+eggs,free range eggs|medium eggs|large eggs,Dairy & Eggs,6,Near milk and butter,bacon|bread|butter
+batteries,AA batteries|AAA batteries|duracell|energizer,Batteries & Electricals,10,Near front of aisle eye level,
+washing up liquid,dish soap|fairy|dishwashing liquid,Cleaning,8,Front of aisle left,sponges|gloves
+toilet roll,loo roll|toilet paper|bathroom tissue,Toiletries,9,Large packs bottom shelf,kitchen roll
+toothpaste,dental care|colgate|whitening toothpaste,Toiletries,9,Dental care section eye level,toothbrush|mouthwash
+bread,loaf|sliced bread|white bread|wholemeal,Bakery,2,Full aisle multiple shelves,butter|jam
+cheese,cheddar|parmesan|mozzarella|brie,Dairy & Eggs,6,Large cheese section centre,pasta|crackers
